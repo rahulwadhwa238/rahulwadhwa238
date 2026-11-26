@@ -5,29 +5,24 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description"
-    content="Rahul Wadhwa — Senior Full Stack Engineer specializing in React, Java, Spring Boot, cloud deployments, and LLM/RAG integrations.">
-  <title>Rahul Wadhwa — Senior Full Stack Engineer</title>
+    content="Rahul Wadhwa — Senior Frontend Engineer specializing in React.js, React Native, JavaScript, TypeScript and AI-enabled application exploration.">
+  <title>Rahul Wadhwa — Senior Frontend Engineer</title>
   <style>
     @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap');
 
     :root {
-      --fs-xl: 26px;
-      --fs-lg: 15px;
-      --fs-md: 11px;
       --ink: #1a1a1a;
       --muted: #555;
       --line: #ddd;
-      --blue: #1a5fb4;
+      --blue: #1a5fb4
     }
 
-    *,
-    *::before,
-    *::after {
-      box-sizing: border-box;
+    * {
+      box-sizing: border-box
     }
 
     html {
-      -webkit-text-size-adjust: 100%;
+      -webkit-text-size-adjust: 100%
     }
 
     body {
@@ -35,71 +30,66 @@
       font-family: "DM Sans", Arial, sans-serif;
       background: #e8e8e8;
       color: var(--ink);
-      font-size: var(--fs-md);
-      line-height: 1.45;
+      font-size: 11px;
+      line-height: 1.45
     }
 
     .page {
       width: min(100%, 794px);
-      min-height: 0;
       margin: 24px auto;
       padding: 28px 32px 24px;
       background: #fff;
-      box-shadow: 0 4px 24px rgba(0, 0, 0, .13);
+      box-shadow: 0 4px 24px rgba(0, 0, 0, .13)
     }
 
     .header {
       border-bottom: 1.5px solid var(--ink);
       padding-bottom: 9px;
-      margin-bottom: 16px;
+      margin-bottom: 16px
     }
 
     .header h1 {
       margin: 0 0 2px;
-      font-size: var(--fs-xl);
+      font-size: 26px;
       font-weight: 700;
       letter-spacing: -.3px;
       line-height: 1.1;
-      color: #0d0d0d;
+      color: #0d0d0d
     }
 
     .title-tag {
       margin-bottom: 6px;
-      font-size: var(--fs-lg);
+      font-size: 15px;
       font-weight: 500;
-      color: var(--muted);
+      color: var(--muted)
     }
 
     .contact-row {
       display: flex;
       flex-wrap: wrap;
       gap: 4px 10px;
-      font-size: var(--fs-md);
-      color: #444;
-    }
-
-    .contact-row span {
-      overflow-wrap: anywhere;
+      font-size: 11px;
+      color: #444
     }
 
     .contact-row a {
       color: var(--blue);
-      text-decoration: none;
+      text-decoration: none
     }
 
     .body {
       display: grid;
       grid-template-columns: minmax(0, 1fr) 186px;
       gap: 20px;
-      align-items: start;
+      align-items: start
     }
 
     section {
-      margin: 0 0 15px;
+      margin: 0 0 15px
     }
 
     section:last-child {
-      margin-bottom: 0;
+      margin-bottom: 0
     }
 
     .sec-title {
@@ -107,54 +97,53 @@
       padding-bottom: 3px;
       border-bottom: .5px solid var(--line);
       color: #777;
-      font-size: var(--fs-lg);
+      font-size: 15px;
       font-weight: 700;
       letter-spacing: 1.4px;
-      text-transform: uppercase;
+      text-transform: uppercase
     }
 
     .summary p {
       margin: 0;
-      font-size: var(--fs-md);
+      font-size: 11px;
       line-height: 1.55;
-      color: #2a2a2a;
+      color: #2a2a2a
     }
 
     .job {
       margin-bottom: 11px;
-      break-inside: avoid;
-      page-break-inside: avoid;
+      break-inside: avoid
     }
 
     .job:last-child {
-      margin-bottom: 0;
+      margin-bottom: 0
     }
 
     .job-top {
       display: flex;
       justify-content: space-between;
       align-items: flex-start;
-      gap: 8px;
+      gap: 8px
     }
 
     .job-title {
-      font-size: var(--fs-lg);
+      font-size: 15px;
       font-weight: 700;
-      color: #111;
+      color: #111
     }
 
     .job-date {
       flex-shrink: 0;
-      font-size: var(--fs-md);
+      font-size: 11px;
       color: #777;
       white-space: nowrap;
-      padding-top: 1px;
+      padding-top: 1px
     }
 
     .job-company {
       margin-bottom: 4px;
-      font-size: var(--fs-md);
-      color: var(--muted);
+      font-size: 11px;
+      color: var(--muted)
     }
 
     .badge {
@@ -164,17 +153,13 @@
       border-radius: 3px;
       background: #eef3fb;
       color: var(--blue);
-      font-size: 10px;
-      font-weight: 500;
-      vertical-align: middle;
-      print-color-adjust: exact;
-      -webkit-print-color-adjust: exact;
+      font-size: 10px
     }
 
     ul.bullets {
       list-style: none;
       padding: 0;
-      margin: 0;
+      margin: 0
     }
 
     ul.bullets li {
@@ -182,25 +167,20 @@
       margin-bottom: 2.5px;
       padding-left: 11px;
       color: #2a2a2a;
-      font-size: var(--fs-md);
-      line-height: 1.45;
+      font-size: 11px;
+      line-height: 1.45
     }
 
-    ul.bullets li::before {
-      content: "\2022";
+    ul.bullets li:before {
+      content: "•";
       position: absolute;
       left: 1px;
       top: 0;
-      color: #777;
-    }
-
-    .m {
-      font-weight: 700;
-      color: #0d0d0d;
+      color: #777
     }
 
     .skill-group {
-      margin-bottom: 9px;
+      margin-bottom: 9px
     }
 
     .skill-label {
@@ -209,13 +189,13 @@
       font-size: 10px;
       font-weight: 700;
       letter-spacing: .8px;
-      text-transform: uppercase;
+      text-transform: uppercase
     }
 
     .skill-tags {
       display: flex;
       flex-wrap: wrap;
-      gap: 3px;
+      gap: 3px
     }
 
     .tag {
@@ -226,135 +206,105 @@
       background: #f5f5f3;
       color: #333;
       font-size: 10px;
-      line-height: 1.5;
-      overflow-wrap: anywhere;
-      print-color-adjust: exact;
-      -webkit-print-color-adjust: exact;
+      line-height: 1.5
     }
 
     .tag.accent {
       background: #f0f6ff;
       color: var(--blue);
-      border-color: #c8dff1;
+      border-color: #c8dff1
     }
 
     .edu-name,
     .proj-name {
       margin-bottom: 1px;
       color: #111;
-      font-size: var(--fs-lg);
-      font-weight: 700;
+      font-size: 15px;
+      font-weight: 700
     }
 
     .edu-sub,
     .proj-desc {
       color: var(--muted);
-      font-size: var(--fs-md);
+      font-size: 11px
     }
 
     .edu-sub {
-      margin-bottom: 3px;
-    }
-
-    .edu-gpa {
-      display: inline-block;
-      padding: 1px 6px;
-      border-radius: 3px;
-      background: #f0faf4;
-      color: #1b7a45;
-      font-size: var(--fs-md);
-      font-weight: 700;
-      print-color-adjust: exact;
-      -webkit-print-color-adjust: exact;
+      margin-bottom: 3px
     }
 
     .project {
       margin-bottom: 7px;
-      break-inside: avoid;
-      page-break-inside: avoid;
-    }
-
-    .project:last-child {
-      margin-bottom: 0;
+      break-inside: avoid
     }
 
     .proj-desc {
-      line-height: 1.4;
+      line-height: 1.4
     }
 
-    @media (max-width: 680px) {
+    @media(max-width:680px) {
       .page {
         margin: 0 auto;
-        padding: 22px 18px;
+        padding: 22px 18px
       }
 
       .body {
         grid-template-columns: 1fr;
-        gap: 0;
+        gap: 0
       }
 
       .sidebar {
-        display: contents;
+        display: contents
       }
 
       .header h1 {
-        font-size: 24px;
+        font-size: 24px
       }
 
       .job-top {
-        gap: 5px;
+        gap: 5px
       }
 
       .job-date {
         white-space: normal;
-        text-align: right;
+        text-align: right
       }
     }
 
     @media print {
       @page {
         size: A4;
-        margin: 7mm;
+        margin: 7mm
       }
 
       body {
         background: #fff;
-        font-size: 10pt;
+        font-size: 10pt
       }
 
       .page {
         width: 100%;
-        min-height: 0;
-        max-height: none;
         margin: 0;
         padding: 0;
         box-shadow: none;
-        zoom: .90;
+        zoom: .90
       }
 
       .body {
         grid-template-columns: minmax(0, 1fr) 175px;
-        gap: 16px;
+        gap: 16px
       }
 
       a {
         color: inherit !important;
-        text-decoration: none;
+        text-decoration: none
       }
 
       .header,
       section,
       .job,
       .project {
-        break-inside: avoid;
-      }
-
-      .tag,
-      .tag.accent,
-      .badge,
-      .edu-gpa {
-        print-color-adjust: exact;
-        -webkit-print-color-adjust: exact;
+        break-inside: avoid
       }
     }
   </style>
@@ -364,193 +314,150 @@
   <main class="page">
     <header class="header">
       <h1>Rahul Wadhwa</h1>
-      <div class="title-tag">Senior Full Stack Engineer &nbsp;&middot;&nbsp; React &middot; Java &middot; Spring Boot
-        &middot; Cloud &amp; LLM/RAG Integration</div>
+      <div class="title-tag">Senior Frontend Engineer &nbsp;·&nbsp; React.js · React Native · JavaScript · TypeScript
+      </div>
       <div class="contact-row">
-        <span>Faridabad, Haryana</span>
-        <span>+91-99538-06038</span>
+        <span>Faridabad, Haryana, India</span><span>+91-99538-06038</span>
         <span><a href="mailto:rahulwadhwa238@gmail.com">rahulwadhwa238@gmail.com</a></span>
         <span><a href="https://linkedin.com/in/rahulwadhwa238">linkedin.com/in/rahulwadhwa238</a></span>
         <span><a href="https://github.com/rahulwadhwa238">github.com/rahulwadhwa238</a></span>
       </div>
     </header>
-
     <div class="body">
       <div class="main">
         <section class="summary">
           <h2 class="sec-title">Profile</h2>
-          <p>Senior Full Stack Engineer with <strong>6+ years</strong> in delivering scalable enterprise software and platforms using
-            <strong>React.js, Java and Spring Boot</strong> with distributed systems and microservice architecture leveraging AI-assisted
-            development tools (including <strong>OpenAI Generative model, Github Co Pilot Agentic model, MCP and RAG
-            integration</strong>) for tasks like POC, code reviews, assisted development, debugging and documentation. Led
-            end-to-end delivery of enterprise modules serving vast user base, with ownership across <strong>API gateway
-            security, biometric authentication, and CI/CD pipelines writing code, test cases and reviewing PR</strong>. Proven
-            track record improving conversion, compressing release cycles, and mentoring engineering teams.</p>
+          <p>Senior Frontend Engineer with <strong>6+ years of software engineering experience</strong> building web and
+            mobile applications with <strong>React.js, React Native, JavaScript and Redux</strong>. Experienced in
+            consumer mobile applications and enterprise digital banking workflows, including customer onboarding,
+            account servicing and passbook journeys. Strong in frontend implementation, REST API integration,
+            third-party SDKs, state management and cross-functional delivery. Alongside frontend engineering, developing
+            practical experience with <strong>Python-based document processing, semantic retrieval and RAG</strong>
+            through a personal project and AI proof-of-concept work.</p>
         </section>
-
         <section>
           <h2 class="sec-title">Experience</h2>
-
           <article class="job">
             <div class="job-top">
               <div class="job-title">Senior Full Stack Engineer</div>
               <div class="job-date">Jul 2026 – Present</div>
             </div>
-            <div class="job-company">Innodata <span class="badge">Cloud · Backend · AI</span></div>
+            <div class="job-company">Innodata <span class="badge">Application Support · Migration</span></div>
             <ul class="bullets">
-              <li>Deploy and troubleshoot applications on <span class="m">AWS EC2</span> using secure SSH/SCP access,
-                while monitoring application health and deployment status.</li>
-              <li>Build and integrate <span class="m">Python-based LLM and Retrieval-Augmented Generation (RAG)</span>
-                workflows for document processing, contextual retrieval, and AI-enabled application features.</li>
-              <li>Develop and enhance backend services using <span class="m">Java and Spring Boot</span>, focusing on
-                maintainable code, service reliability, and scalable architecture.</li>
+              <li>Support and maintain a legacy enterprise application, including application and database migration
+                activities to a new virtual machine environment.</li>
+              <li>Perform deployment validation, troubleshooting and operational checks during migration and maintenance
+                work.</li>
+              <li>Explore AI-enabled proof-of-concept workflows alongside project support responsibilities.</li>
             </ul>
           </article>
-
           <article class="job">
             <div class="job-top">
-              <div class="job-title">Senior Consultant – Technology Consulting</div>
+              <div class="job-title">Senior Technical Consultant</div>
               <div class="job-date">Dec 2022 – Jun 2026</div>
             </div>
-            <div class="job-company">Ernst &amp; Young (EY), Gurugram <span class="badge">Fintech · Enterprise</span>
-            </div>
+            <div class="job-company">Ernst &amp; Young (EY) · Airtel Payments Bank <span class="badge">Digital Banking ·
+                React.js</span></div>
             <ul class="bullets">
-              <li>Built and enhanced <span class="m">three digital banking modules</span> covering savings accounts,
-                transactions, and passbook workflows using React.js and Spring Boot microservices for a platform serving
-                <span class="m">30K+ daily active users</span>.
-              </li>
-              <li>Integrated face and biometric authentication into onboarding flows; to streamline digital onboarding
-                and reduce manual KYC effort.</li>
-              <li>Improved API security using <strong>Kong, Nginx, and Spring Security</strong> with JWT and OAuth 2.0;
-                to strengthen API protection and support secure customer journeys.</li>
-              <li>Used AI-assisted development tools, including Claude Code and GitHub Copilot, for code analysis,
-                pull-request reviews, and test generation to support faster development and more consistent code
-                quality.</li>
+              <li>Developed and enhanced React.js workflows across digital banking journeys, including Savings Bank
+                Account, debit card product integration, re-KYC and insurance.</li>
+              <li>Built customer profile servicing workflows for name, mobile number and PAN updates, incorporating
+                biometric authentication and OTP-based verification.</li>
+              <li>Owned frontend development of a Passbook issuance, update and printing workflow, launched from the
+                Mitra Android application through a WebView.</li>
+              <li>Integrated REST APIs, coordinated API contracts and payload requirements with backend engineers, and
+                supported releases through the change-request process.</li>
+              <li>Worked in a cross-functional Agile team and presented the Passbook feature to senior product and
+                business stakeholders.</li>
             </ul>
           </article>
-
           <article class="job">
             <div class="job-top">
               <div class="job-title">Software Engineer</div>
               <div class="job-date">Mar 2021 – Nov 2022</div>
             </div>
-            <div class="job-company">TechAhead Corp, Noida <span class="badge">Product · Services</span></div>
+            <div class="job-company">TechAhead <span class="badge">React Native · Mobile</span></div>
             <ul class="bullets">
-              <li>Delivered <span class="m">five production React applications</span> and integrated REST APIs with
-                Java/Spring Boot services across projects using AWS, Docker, and Kubernetes.</li>
-              <li>Improved frontend performance through component architecture, Redux, React Router, memoization, lazy
-                loading, and code splitting; page-load time improved by <span class="m">35%</span> .</li>
-              <li>Facilitated weekly code reviews for a six-person team and introduced linting standards and
-                pull-request checklists.</li>
+              <li>Developed and maintained React Native application features across PicklePlay, CatchAll and Aquatherm
+                FieldPro.</li>
+              <li>Built mobile UI screens and workflows, integrated backend APIs and implemented state management using
+                Redux, Redux Saga and Redux Toolkit.</li>
+              <li>Worked on Google and Apple sign-in, Stripe, Firebase, Google Maps/Places, recommendation lists,
+                animations, chat and native-module bridging.</li>
+              <li>Supported application maintenance, debugging and feature enhancements across client projects.</li>
             </ul>
           </article>
-
           <article class="job">
             <div class="job-top">
               <div class="job-title">Software Engineer</div>
               <div class="job-date">Jan 2020 – Feb 2021</div>
             </div>
-            <div class="job-company">Grazitti Interactive, Panchkula <span class="badge">SaaS · Enterprise</span></div>
+            <div class="job-company">Grazitti Interactive <span class="badge">React Native · Mobile</span></div>
             <ul class="bullets">
-              <li>Delivered customer-facing features using Spring Boot and React Native across <span class="m">four
-                  major releases</span> for enterprise SaaS clients.</li>
-              <li>Used Mixpanel and Kibana to investigate application bottlenecks and support three product fixes.</li>
+              <li>Developed React Native UI screens and user workflows for HANY, a home-services application.</li>
+              <li>Integrated backend APIs and collaborated with a three-developer team on mobile application
+                development.</li>
             </ul>
           </article>
         </section>
-
         <section>
           <h2 class="sec-title">Key Projects</h2>
           <article class="project">
             <div class="proj-name">Airtel Payments Bank</div>
-            <div class="proj-desc">Digital banking workflows for savings accounts, passbook, and re-KYC, built with
-              React.js and Spring Boot; platform serving 30K+ daily active users.</div>
+            <div class="proj-desc">React.js frontend development for account and servicing journeys, including savings
+              account, debit card integration, re-KYC, customer profile updates and Passbook workflows.</div>
           </article>
           <article class="project">
-            <div class="proj-name">HANY</div>
-            <div class="proj-desc">On-demand platform with booking, payment, and tracking workflows.</div>
-          </article>
-          <article class="project">
-            <div class="proj-name">Aquatherm FieldPro</div>
-            <div class="proj-desc">Offline-first React Native application with asynchronous timers and push
-              notifications.</div>
+            <div class="proj-name">Document RAG System</div>
+            <div class="proj-desc">In-progress personal project exploring PDF text extraction, chunking, local indexing
+              and semantic retrieval for context-grounded document question answering.</div>
           </article>
           <article class="project">
             <div class="proj-name">CatchAll</div>
-            <div class="proj-desc">Social discovery application built with React Native and Google Places API.</div>
+            <div class="proj-desc">React Native application work involving recommendation lists, UI animations, Google
+              Maps/Places, third-party authentication and chat integrations.</div>
+          </article>
+          <article class="project">
+            <div class="proj-name">Aquatherm FieldPro / PicklePlay / HANY</div>
+            <div class="proj-desc">React Native UI, workflow implementation, backend API integration and application
+              maintenance.</div>
           </article>
         </section>
       </div>
-
       <aside class="sidebar">
         <section>
           <h2 class="sec-title">Skills</h2>
           <div class="skill-group">
             <div class="skill-label">Frontend</div>
-            <div class="skill-tags">
-              <span class="tag accent">React.js</span>
-              <span class="tag accent">Next.js</span>
-              <span class="tag accent">React Native</span>
-              <span class="tag accent">Redux</span>
-              <span class="tag accent">TypeScript</span>
-              <span class="tag accent">JavaScript</span>
-              <span class="tag accent">Tailwind CSS</span>
-              <span class="tag accent">React Router</span>
-            </div>
+            <div class="skill-tags"><span class="tag accent">React.js</span><span class="tag accent">React
+                Native</span><span class="tag accent">JavaScript</span><span class="tag accent">TypeScript</span><span
+                class="tag accent">Redux</span><span class="tag accent">Redux Saga</span><span class="tag accent">Redux
+                Toolkit</span><span class="tag accent">HTML5</span><span class="tag accent">CSS3</span></div>
           </div>
           <div class="skill-group">
-            <div class="skill-label">Backend</div>
-            <div class="skill-tags">
-              <span class="tag accent">Java</span>
-              <span class="tag accent">Spring Boot</span>
-              <span class="tag accent">Spring Security</span>
-              <span class="tag accent">JPA / Hibernate</span>
-              <span class="tag accent">REST APIs</span>
-              <span class="tag accent">Spring AI</span>
-              <span class="tag accent">Kafka</span>
-              <span class="tag accent">Microservices</span>
-            </div>
+            <div class="skill-label">APIs &amp; Integrations</div>
+            <div class="skill-tags"><span class="tag accent">REST APIs</span><span class="tag accent">Axios</span><span
+                class="tag accent">Firebase</span><span class="tag accent">Stripe</span><span class="tag accent">Google
+                Maps / Places</span><span class="tag accent">Google / Apple Sign-In</span><span
+                class="tag accent">Android WebView</span></div>
           </div>
           <div class="skill-group">
-            <div class="skill-label">Cloud &amp; DevOps</div>
-            <div class="skill-tags">
-              <span class="tag accent">AWS EC2</span>
-              <span class="tag accent">AWS</span>
-              <span class="tag accent">Docker</span>
-              <span class="tag accent">Jenkins</span>
-              <span class="tag accent">CI/CD</span>
-              <span class="tag accent">Kong</span>
-              <span class="tag accent">Nginx</span>
-              <span class="tag accent">Kubernetes</span>
-              <span class="tag accent">Linux / SSH / SCP</span>
-            </div>
+            <div class="skill-label">Engineering</div>
+            <div class="skill-tags"><span class="tag accent">Agile / Scrum</span><span class="tag accent">API
+                Coordination</span><span class="tag accent">Debugging</span><span class="tag accent">Release
+                Coordination</span></div>
           </div>
           <div class="skill-group">
-            <div class="skill-label">Data</div>
-            <div class="skill-tags">
-              <span class="tag accent">MySQL</span>
-              <span class="tag accent">Oracle SQL</span>
-              <span class="tag accent">MongoDB</span>
-            </div>
-          </div>
-          <div class="skill-group">
-            <div class="skill-label">AI &amp; Tooling</div>
-            <div class="skill-tags">
-              <span class="tag accent">Python</span>
-              <span class="tag accent">LLM Integration</span>
-              <span class="tag accent">RAG</span>
-              <span class="tag accent">MCP</span>
-              <span class="tag accent">GitHub Copilot</span>
-              <span class="tag accent">Claude Code</span>
-            </div>
+            <div class="skill-label">AI — Complementary</div>
+            <div class="skill-tags"><span class="tag accent">Python</span><span class="tag accent">Document
+                Processing</span><span class="tag accent">Semantic Retrieval</span><span class="tag accent">RAG
+                Concepts</span><span class="tag accent">LLM POCs</span></div>
           </div>
         </section>
-
         <section>
           <h2 class="sec-title">Education</h2>
           <div class="edu-name">B.Tech — Computer Science</div>
-          <div class="edu-sub">Lingaya's Vidyapeeth, Faridabad<br>2016 – 2020</div>
-          <span class="edu-gpa">GPA 8.5 / 10</span>
+          <div class="edu-sub">2016 – 2020</div>
         </section>
       </aside>
     </div>

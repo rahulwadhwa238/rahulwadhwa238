@@ -1,137 +1,87 @@
 # Rahul Wadhwa
 
-**Senior Full Stack Engineer · React · Java · Spring Boot · AWS · AI/RAG Integration**
+**Senior Frontend Engineer | React.js | React Native | JavaScript | TypeScript**
 
-📍 Faridabad, Haryana, India  
-📧 rahulwadhwa238@gmail.com · 📱 +91-99538-06038
+Faridabad, Haryana, India  
+[rahulwadhwa238@gmail.com](mailto:rahulwadhwa238@gmail.com) · +91-99538-06038
 
-- **LinkedIn:** [linkedin.com/in/rahulwadhwa238](https://linkedin.com/in/rahulwadhwa238)
-- **GitHub:** [github.com/rahulwadhwa238](https://github.com/rahulwadhwa238)
-- **HackerRank:** [hackerrank.com/profile/rahulwadhwa238](https://www.hackerrank.com/profile/rahulwadhwa238)
-
----
-
-## 👨‍💻 Profile
-
-Senior Full Stack Engineer with **6+ years of experience** building and supporting enterprise applications using **React.js, Java, and Spring Boot**. Experienced in digital banking platforms, REST API integration, frontend performance optimization, application security, and cloud-based deployments.
-
-Worked on digital banking modules at **Airtel Payments Bank through EY**, supporting savings accounts, transactions, passbook, and digital onboarding workflows for a platform serving **30K+ daily active users**.
-
-Currently working with **Java, Spring Boot, AWS EC2, and Python-based LLM/RAG integrations**, with a focus on building reliable, maintainable, and scalable software.
-
-I enjoy solving engineering problems across the stack, understanding system design trade-offs, and exploring practical applications of AI in software development.
+- [LinkedIn](https://www.linkedin.com/in/rahulwadhwa238/)
+- [GitHub](https://github.com/rahulwadhwa238)
 
 ---
 
-## 💼 Experience
+## Profile
 
-### Senior Full Stack Engineer
-**Innodata** · Cloud · Backend · AI
+Senior Frontend Engineer with **6+ years of software engineering experience** building web and mobile applications with **React.js, React Native, JavaScript and Redux**. Experienced in consumer mobile applications and enterprise digital banking workflows, including customer onboarding, account servicing and passbook journeys. Strong in frontend implementation, REST API integration, third-party SDKs, state management and cross-functional delivery.
 
+Alongside frontend engineering, I am developing practical experience with **Python-based document processing, semantic retrieval and Retrieval-Augmented Generation (RAG)** through a personal project and AI proof-of-concept work. My primary focus remains frontend engineering, with AI as a complementary capability.
+
+## Experience
+
+### Senior Full Stack Engineer — Innodata
 *Jul 2026 – Present*
 
-- Deploy and troubleshoot applications on **AWS EC2**, using secure SSH/SCP access to monitor application health and deployment status.
-- Build and integrate **Python-based LLM and Retrieval-Augmented Generation (RAG) workflows** for document processing, contextual retrieval, and AI-enabled application features.
-- Develop and enhance backend services using **Java and Spring Boot**, focusing on maintainable code, service reliability, and scalable architecture.
+- Supporting and maintaining a legacy enterprise application, including application and database migration activities to a new virtual machine environment.
+- Performing deployment validation, troubleshooting and operational checks during migration and maintenance work.
+- Exploring AI-enabled proof-of-concept workflows alongside project support responsibilities.
 
-### Senior Consultant – Technology Consulting
-**Ernst & Young (EY)** · Gurugram · Fintech · Enterprise
+### Senior Technical Consultant — Ernst & Young (EY)
+*Dec 2022 – Jun 2026 · Airtel Payments Bank engagement*
 
-*Dec 2022 – Jun 2026*
+- Developed and enhanced React.js workflows across digital banking journeys, including Savings Bank Account, debit card product integration, re-KYC and insurance.
+- Built customer profile servicing workflows for updates to name, mobile number and PAN, incorporating biometric authentication and OTP-based verification.
+- Owned frontend development of a Passbook issuance, update and printing workflow, launched from the Mitra Android application through a WebView.
+- Integrated REST APIs, coordinated API contracts and payload requirements with backend engineers, and supported release delivery through the change-request process.
+- Worked in a cross-functional Agile team and presented the Passbook feature to senior product and business stakeholders.
 
-- Built and enhanced **three digital banking modules** covering savings accounts, transactions, and passbook workflows using React.js and Spring Boot microservices.
-- Integrated face and biometric authentication into digital onboarding flows to streamline onboarding and reduce manual KYC effort.
-- Improved API security using **Kong, Nginx, and Spring Security**, with JWT and OAuth 2.0 to strengthen API protection and secure customer journeys.
-- Used AI-assisted development tools, including Claude Code and GitHub Copilot, for code analysis, pull-request reviews, and test generation.
-
-### Software Engineer
-**TechAhead Corp** · Noida · Product · Services
-
+### Software Engineer — TechAhead
 *Mar 2021 – Nov 2022*
 
-- Delivered **five production React applications**, integrating REST APIs with Java/Spring Boot services across projects using AWS, Docker, and Kubernetes.
-- Improved frontend performance through component architecture, Redux, React Router, memoization, lazy loading, and code splitting.
-- Facilitated weekly code reviews for a six-person team and introduced linting standards and pull-request checklists.
+- Developed and maintained React Native application features across PicklePlay, CatchAll and Aquatherm FieldPro.
+- Built mobile UI screens and workflows, integrated backend APIs and implemented application state management using Redux, Redux Saga and Redux Toolkit.
+- Worked on integrations and features including Google and Apple sign-in, Stripe, Firebase, Google Maps/Places, recommendation lists, animations, chat and native-module bridging.
+- Supported application maintenance, debugging and feature enhancements across multiple client projects.
 
-### Software Engineer
-**Grazitti Interactive** · Panchkula · SaaS · Enterprise
-
+### Software Engineer — Grazitti Interactive
 *Jan 2020 – Feb 2021*
 
-- Delivered customer-facing features using **Spring Boot and React Native** across four major releases for enterprise SaaS clients.
-- Used Mixpanel and Kibana to investigate application bottlenecks, support product fixes, and improve application reliability.
+- Developed React Native UI screens and user workflows for HANY, a home-services application.
+- Integrated backend APIs and collaborated with a three-developer team on mobile application development.
+
+## Technical Skills
+
+**Frontend:** React.js, React Native, JavaScript, TypeScript, Redux, Redux Saga, Redux Toolkit, HTML5, CSS3  
+**API & Integrations:** REST APIs, Axios, Google Maps/Places, Firebase, Stripe, Google/Apple Sign-In, third-party SDK integration  
+**Mobile:** React Native, Android WebView integration, native-module bridging  
+**Engineering:** Agile/Scrum, API contract coordination, debugging, release coordination, application maintenance  
+**AI (complementary):** Python, document processing, text extraction, chunking, semantic retrieval, RAG concepts, LLM/AI proof-of-concept exploration
+
+## Selected Projects
+
+### Document RAG System — Personal Project
+*Python · Document Processing · Semantic Retrieval*
+
+An in-progress project exploring document ingestion, PDF text extraction, text chunking, local indexing and semantic retrieval as the foundation for context-grounded document question answering. The project emphasizes traceability and retrieval quality; it is a personal project, not a production AI platform.
+
+### Airtel Payments Bank — Digital Banking
+React.js frontend development for account and servicing journeys, including savings account, debit card integration, re-KYC, customer profile updates and Passbook workflows.
+
+### CatchAll — React Native
+Mobile application work involving recommendation lists, UI animations, Google Maps/Places, third-party authentication and chat integrations.
+
+### Aquatherm FieldPro / PicklePlay / HANY
+React Native UI, workflow implementation, backend API integration and application maintenance.
+
+## Education
+
+**B.Tech — Computer Science** · 2016–2020
+
+## Current Focus
+
+- Senior frontend engineering with React.js, TypeScript and modern JavaScript.
+- Frontend architecture, state management, API integration and maintainable UI development.
+- Building AI-enabled application features through practical LLM and RAG experimentation.
 
 ---
 
-## 🛠️ Technical Skills
-
-### Frontend Development
-`React.js` · `Next.js` · `React Native` · `Redux` · `TypeScript` · `JavaScript` · `Tailwind CSS` · `React Router`
-
-### Backend Development
-`Java` · `Spring Boot` · `Spring Security` · `Spring AI` · `JPA / Hibernate` · `REST APIs` · `Microservices` · `Kafka`
-
-### Cloud & DevOps
-`AWS` · `AWS EC2` · `Docker` · `Jenkins` · `CI/CD` · `Kong` · `Nginx` · `Kubernetes` · `Linux` · `SSH / SCP`
-
-### Databases
-`MySQL` · `Oracle SQL` · `MongoDB`
-
-### AI & Engineering Tools
-`Python` · `LLM Integration` · `Retrieval-Augmented Generation (RAG)` · `Model Context Protocol (MCP)` · `GitHub Copilot` · `Claude Code`
-
----
-
-## 🚀 Key Projects
-
-### Airtel Payments Bank
-**Digital Banking Platform**
-
-Worked on savings account, passbook, transaction, and digital re-KYC workflows using React.js and Spring Boot. The platform served more than **30K daily active users**.
-
-### HANY
-**On-Demand Platform**
-
-An on-demand platform featuring booking, payment, and tracking workflows.
-
-### Aquatherm FieldPro
-**React Native · Mobile Application**
-
-An offline-first mobile application featuring asynchronous timers and push notifications.
-
-### CatchAll
-**React Native · Google Places API**
-
-A social discovery application integrating location-based discovery through Google Places API.
-
-### Document RAG System
-**Python · Information Retrieval · LLM Integration**
-
-An ongoing personal project focused on document ingestion, text extraction, chunking, semantic retrieval, and context-grounded question answering with document-level traceability.
-
----
-
-## 🎓 Education
-
-**B.Tech — Computer Science**
-
-Lingaya's Vidyapeeth, Faridabad  
-2016 – 2020 · **GPA: 8.5 / 10**
-
----
-
-## 🎯 Current Focus
-
-- Building end-to-end applications with **React and Spring Boot**.
-- Deepening backend engineering skills in Java, JPA, REST APIs, and application security.
-- Exploring AWS, Docker, CI/CD, and cloud deployment practices.
-- Developing document-centric AI applications using **LLMs and RAG**.
-- Strengthening system design, application architecture, and software engineering fundamentals.
-
----
-
-## 🤝 Let's Connect
-
-I'm interested in engineering challenges involving full-stack development, digital banking, fintech, cloud-based applications, and practical AI integration.
-
-Feel free to explore my repositories, share feedback, or connect with me to discuss software engineering and technology.
+Interested in Senior Frontend Engineer, Senior React Engineer and Senior Software Engineer – Frontend opportunities.
