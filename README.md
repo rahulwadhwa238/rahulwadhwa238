@@ -12,7 +12,7 @@ Faridabad, Haryana, India
 
 ## Profile
 
-Senior Frontend Engineer with **6+ years of software engineering experience** building web and mobile applications with **React.js, React Native, JavaScript and Redux**. Experienced in consumer mobile applications and enterprise digital banking workflows, including customer onboarding, account servicing and passbook journeys. Strong in frontend implementation, REST API integration, third-party SDKs, state management and cross-functional delivery.
+Senior Frontend Engineer with **7+ years of software engineering experience** building web and mobile applications with **React.js, React Native, JavaScript and Redux**. Experienced in consumer mobile applications and enterprise digital banking workflows, including customer onboarding, account servicing and passbook journeys. Strong in frontend implementation, REST API integration, third-party SDKs, state management and cross-functional delivery.
 
 Alongside frontend engineering, I am developing practical experience with **Python-based document processing, semantic retrieval and Retrieval-Augmented Generation (RAG)** through a personal project and AI proof-of-concept work. My primary focus remains frontend engineering, with AI as a complementary capability.
 
